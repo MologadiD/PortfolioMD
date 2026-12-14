@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mologadi Dikgale — Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Mologadi Dikgale, Software Engineer based in Cape Town, South Africa, building full-stack web, desktop, and mobile applications."
+  />
+
+  <!-- Google Fonts matching the editorial serif + geometric sans-serif hierarchy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo">Mologadi Dikgale</a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Collapsible Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section">
+      <!-- Soft radial light-pink ambient glow replacing the lime wash -->
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-badge-top reveal">
+          <span class="laurel-icon" aria-hidden="true">✦</span>
+          <span>Cape Town, South Africa &bull; ICT Application Development</span>
+          <span class="laurel-icon" aria-hidden="true">✦</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="hero-greeting">Hi, I’m Mologadi</span>
+          <span class="hero-role">Software Engineer</span>
+        </h1>
+
+        <div class="hero-stage">
+          <!-- Left Floating Status Pill -->
+          <div class="hero-side-left reveal">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to junior developer roles</span>
+            </div>
+
+            <div class="hero-edu-summary">
+              <p class="eyebrow-label">/ Academic Foundation</p>
+              <p class="hero-meta-text">
+                <strong>Diploma in ICT: Application Development</strong><br />
+                Cape Peninsula University of Technology (Expected 2026)
+              </p>
+            </div>
+          </div>
+
+          <!-- Center Portrait Frame -->
+          <div class="hero-portrait-wrapper reveal">
+            <div class="portrait-backdrop"></div>
+            <img
+              src="me.jpeg"
+              alt="Portrait of Mologadi Dikgale, Software Engineer"
+              class="hero-portrait"
+            />
+          </div>
+
+          <!-- Right Value Proposition & CTA -->
+          <div class="hero-side-right reveal">
+            <p class="hero-description">
+              Passionate about turning real-world problems into accessible,
+              user-friendly web, desktop, and mobile applications through
+              thoughtful engineering and clean database design.
+            </p>
+
+            <a href="#contact" class="btn-primary">
+              <span aria-hidden="true">&rarr;</span>
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Stack Marquee / Strip (Matching the logo strip below hero) -->
+      <div class="tech-strip-wrapper">
+        <div class="container tech-strip">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>Python</span>
+          <span>JavaScript</span>
+          <span>React Native</span>
+          <span>Node.js</span>
+          <span>MySQL &amp; Supabase</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about-section" id="about">
+      <div class="container about-container">
+        <p class="script-kicker reveal">/ About Me</p>
+
+        <div class="about-statement-wrapper reveal">
+          <!-- Floating Discipline Pills (Left & Right, matching reference) -->
+          <div class="floating-pills-col left-pills" aria-hidden="true">
+            <span class="floating-pill">
+              <i class="pill-dot dot-pink"></i> Full-Stack Dev
+            </span>
+            <span class="floating-pill">
+              <i class="pill-dot dot-rose"></i> Database Design
+            </span>
+            <span class="floating-pill">
+              <i class="pill-dot dot-slate"></i> REST APIs
+            </span>
+          </div>
+
+          <h2 class="about-statement">
+            My focus is on combining solid software engineering principles,
+            structured database architecture, and user empathy
+            <span class="muted-phrase">
+              to build reliable applications that solve everyday community and
+              business problems.
+            </span>
+          </h2>
+
+          <div class="floating-pills-col right-pills" aria-hidden="true">
+            <span class="floating-pill">
+              <i class="pill-dot dot-pink"></i> Mobile Apps
+            </span>
+            <span class="floating-pill">
+              <i class="pill-dot dot-rose"></i> System Testing
+            </span>
+            <span class="floating-pill">
+              <i class="pill-dot dot-slate"></i> UI/UX Clarity
+            </span>
+          </div>
+        </div>
+
+        <div class="about-details-grid reveal">
+          <div class="about-card">
+            <h3>Background &amp; Approach</h3>
+            <p>
+              I am an Application Development student who has completed all three
+              years of my ICT diploma at Cape Peninsula University of
+              Technology and am ready to step into a junior developer role. My
+              approach centers on writing maintainable, well-tested code,
+              designing clear relational schemas, and building intuitive
+              interfaces that keep end users in mind.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Education</h3>
+            <ul class="education-list">
+              <li>
+                <strong>Diploma in ICT: Application Development</strong>
+                <span>Cape Peninsula University of Technology &bull; Third year completed, final results pending (Expected 2026)</span>
+              </li>
+              <li>
+                <strong>Higher Certificate in ICT</strong>
+                <span>Cape Peninsula University of Technology</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading-center reveal">
+          <p class="script-kicker">/ Technical Stack</p>
+          <h2 class="section-title">Skills &amp; Engineering Depth</h2>
+        </div>
+
+        <!-- 4-Card Staggered Editorial Grid inspired by the "Here's how it works" step cards -->
+        <div class="skills-grid">
+          <!-- Group 1: Backend & Core Languages -->
+          <article class="skill-card reveal">
+            <span class="card-number">01</span>
+            <h3>Backend &amp; Core Languages</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+            <p>
+              <strong>Java</strong> is my primary engineering language across
+              full-stack and desktop development, applying object-oriented
+              architecture, <strong>Spring Boot</strong>, and relational entity
+              mapping to build structured backend services. I also build
+              service layers and backend endpoints using <strong>Python</strong>
+              and <strong>Node.js</strong> with secure Role-Based Access
+              Control (RBAC).
+            </p>
+          </article>
+
+          <!-- Group 2: Frontend & Mobile Development -->
+          <article class="skill-card card-offset reveal">
+            <span class="card-number">02</span>
+            <h3>Frontend &amp; Mobile</h3>
+            <div class="tag-row">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">React Native</span>
+            </div>
+            <p>
+              Experienced in translating wireframes and brand guidelines into
+              responsive, multi-screen web interfaces using semantic
+              <strong>HTML5</strong>, modern <strong>CSS3</strong>, and
+              <strong>JavaScript</strong>, as well as building cross-platform
+              Android mobile experiences with <strong>React Native</strong>.
+            </p>
+          </article>
+
+          <!-- Group 3: Databases & Cloud Storage -->
+          <article class="skill-card reveal">
+            <span class="card-number">03</span>
+            <h3>Databases &amp; Data</h3>
+            <div class="tag-row">
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Apache Derby</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+            <p>
+              Skilled in translating Entity-Relationship Diagrams (ERDs) into
+              normalized relational databases with <strong>MySQL</strong>,
+              <strong>Apache Derby</strong>, and <strong>Supabase</strong>,
+              alongside configuring <strong>Firebase</strong> for cloud data
+              storage and user authentication.
+            </p>
+          </article>
+
+          <!-- Group 4: Tools, IDEs & Analytics -->
+          <article class="skill-card card-offset reveal">
+            <span class="card-number">04</span>
+            <h3>Tools, IDEs &amp; Analytics</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Git / GitHub</span>
+              <span class="tech-tag">Maven</span>
+              <span class="tech-tag">IntelliJ IDEA</span>
+              <span class="tech-tag">VS Code</span>
+              <span class="tech-tag">Power BI &amp; Excel</span>
+            </div>
+            <p>
+              Comfortable managing version control and team workflows with
+              <strong>Git/GitHub</strong>, configuring Java dependencies via
+              <strong>Maven</strong> in <strong>IntelliJ IDEA</strong>,
+              developing web/mobile code in <strong>VS Code</strong>, and
+              organizing structured datasets in <strong>Power BI</strong> and
+              <strong>Excel</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading-center reveal">
+          <p class="script-kicker">/ Best Projects</p>
+          <h2 class="section-title">Selected Works</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: LocalLink Community Store -->
+          <article class="project-card reveal">
+            <div class="project-visual visual-pink-soft">
+              <div class="mockup-window">
+                <div class="window-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-body">
+                  <span class="mockup-pill">18 Screens &bull; 4 User Roles</span>
+                  <div class="mockup-bars">
+                    <div class="bar w-75"></div>
+                    <div class="bar w-50"></div>
+                    <div class="bar-grid">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">LocalLink Community Store</h3>
+
+              <div class="project-block">
+                <h4>Technical Stack &amp; Implementation</h4>
+                <p>
+                  HTML, CSS, JavaScript, Java, Supabase, and Figma. Built 18
+                  responsive screens from Figma-ready mockups, implemented
+                  Role-Based Access Control (RBAC) across four distinct user
+                  roles (student, resident, vendor, faculty) with restricted
+                  routes, and developed a Java backend mapped from a relational
+                  ERD backed by Supabase.
+                </p>
+              </div>
+
+              <div class="project-block">
+                <h4>Project Overview</h4>
+                <p>
+                  A mobile campus marketplace application where students,
+                  residents, vendors, and faculty can buy, sell, manage orders,
+                  and communicate in one unified platform.
+                </p>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/MologadiD/Community-Store-Project-PRM3-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-repo"
+                >
+                  <span>View GitHub Repository</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Helping Hands Community Support App -->
+          <article class="project-card reveal">
+            <div class="project-visual visual-pink-warm">
+              <div class="mockup-window">
+                <div class="window-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-body">
+                  <span class="mockup-pill">Live Geolocation &bull; Shelter Finder</span>
+                  <div class="mockup-bars">
+                    <div class="bar w-80"></div>
+                    <div class="bar w-60"></div>
+                    <div class="bar-grid">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">Helping Hands Community Support App</h3>
+
+              <div class="project-block">
+                <h4>Technical Stack &amp; Implementation</h4>
+                <p>
+                  Java, Python, Mobile Development, and Location APIs.
+                  Engineered a cross-stack mobile architecture pairing a Java
+                  frontend with a Python backend service layer, integrating
+                  real-time geolocation tagging, dynamic status tracking, and
+                  secure authentication with role management to protect user
+                  location privacy.
+                </p>
+              </div>
+
+              <div class="project-block">
+                <h4>Project Overview</h4>
+                <p>
+                  A community response mobile application designed for reporting
+                  individuals in critical condition to emergency responders with
+                  live location sharing, while helping vulnerable residents
+                  locate nearby shelters with available capacity.
+                </p>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/MologadiD/Project-2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-repo"
+                >
+                  <span>View GitHub Repository</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: ClinicConnect (Special Rule: No GitHub Link, Ongoing Group Badge) -->
+          <article class="project-card project-card-wide reveal">
+            <div class="project-visual visual-pink-tint">
+              <div class="mockup-window">
+                <div class="window-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="window-body">
+                  <span class="mockup-pill">Real-Time Booking &bull; RBAC APIs</span>
+                  <div class="mockup-bars">
+                    <div class="bar w-70"></div>
+                    <div class="bar w-90"></div>
+                    <div class="bar-grid">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">ClinicConnect</h3>
+
+              <div class="project-block">
+                <h4>Technical Stack &amp; Implementation</h4>
+                <p>
+                  React Native, Firebase, Node.js, and REST APIs. Built real-time
+                  appointment scheduling logic that validates provider
+                  availability and prevents booking clashes, enforced Role-Based
+                  Access Control (RBAC) through Node.js REST APIs to separate
+                  administrative workflows from the patient portal, and
+                  integrated Firebase for cloud storage and authentication.
+                </p>
+              </div>
+
+              <div class="project-block">
+                <h4>Project Overview</h4>
+                <p>
+                  A mobile healthcare platform for Android that modernises
+                  clinic visits by reducing waiting queues and enabling faster,
+                  organized collection of chronic medication.
+                </p>
+              </div>
+
+              <div class="project-footer">
+                <span class="status-badge-private">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Ongoing Group Project — Repository Private
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ME SECTION ==================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <p class="script-kicker">/ Get In Touch</p>
+          <h2 class="contact-title">Let’s build something impactful together.</h2>
+          <p class="contact-subtitle">
+            Available for junior software engineering, full-stack, and
+            application development opportunities in Cape Town or remote teams.
+          </p>
+
+          <div class="contact-cards">
+            <a
+              href="mailto:dikgalemologadi01@gmail.com"
+              class="contact-item-card"
+            >
+              <span class="contact-label">Email Address</span>
+              <span class="contact-value">dikgalemologadi01@gmail.com</span>
+            </a>
+
+            <a href="tel:+27672012470" class="contact-item-card">
+              <span class="contact-label">Phone Number</span>
+              <span class="contact-value">067 201 2470</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Mologadi Dikgale. All rights reserved.</p>
+      <p class="footer-location">Cape Town, South Africa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
